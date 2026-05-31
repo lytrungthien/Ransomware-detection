@@ -1,0 +1,938 @@
+2025-06-22 01:45:00,783 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-06-22 01:45:00,783 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-06-22 01:45:00,783 - INFO - Added job "trigger_scheduled_scan" to job store "default"
+2025-06-22 01:45:00,783 - INFO - Added job "trigger_scheduled_scan" to job store "default"
+2025-06-22 01:45:00,783 - INFO - Scheduler started
+2025-06-22 01:45:00,783 - INFO - Scheduled scans initialized.
+2025-06-22 01:45:01,689 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.6:5000
+2025-06-22 01:45:01,689 - INFO - [33mPress CTRL+C to quit[0m
+2025-06-22 01:45:01,690 - INFO -  * Restarting with watchdog (windowsapi)
+2025-06-22 01:45:03,290 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-06-22 01:45:03,290 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-06-22 01:45:03,290 - INFO - Added job "trigger_scheduled_scan" to job store "default"
+2025-06-22 01:45:03,290 - INFO - Added job "trigger_scheduled_scan" to job store "default"
+2025-06-22 01:45:03,290 - INFO - Scheduler started
+2025-06-22 01:45:03,291 - INFO - Scheduled scans initialized.
+2025-06-22 01:45:03,293 - WARNING -  * Debugger is active!
+2025-06-22 01:45:03,296 - INFO -  * Debugger PIN: 460-397-792
+2025-06-22 01:48:17,063 - INFO -  * Detected change in 'C:\\Users\\msi\\Desktop\\RDPS\\backend.py', reloading
+2025-06-22 01:48:17,274 - INFO -  * Restarting with watchdog (windowsapi)
+2025-06-22 01:48:18,787 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-06-22 01:48:18,789 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-06-22 01:48:18,789 - INFO - Added job "trigger_scheduled_scan" to job store "default"
+2025-06-22 01:48:18,789 - INFO - Added job "trigger_scheduled_scan" to job store "default"
+2025-06-22 01:48:18,789 - INFO - Scheduler started
+2025-06-22 01:48:18,789 - INFO - Scheduled scans initialized.
+2025-06-22 01:48:18,792 - WARNING -  * Debugger is active!
+2025-06-22 01:48:18,794 - INFO -  * Debugger PIN: 460-397-792
+2025-06-22 01:48:34,651 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-06-22 01:48:34,651 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-06-22 01:48:34,651 - INFO - Added job "trigger_scheduled_scan" to job store "default"
+2025-06-22 01:48:34,651 - INFO - Added job "trigger_scheduled_scan" to job store "default"
+2025-06-22 01:48:34,651 - INFO - Scheduler started
+2025-06-22 01:48:34,651 - INFO - Scheduled scans initialized.
+2025-06-22 01:48:35,576 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.6:5000
+2025-06-22 01:48:35,576 - INFO - [33mPress CTRL+C to quit[0m
+2025-06-22 01:48:35,576 - INFO -  * Restarting with watchdog (windowsapi)
+2025-06-22 01:48:37,057 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-06-22 01:48:37,057 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-06-22 01:48:37,057 - INFO - Added job "trigger_scheduled_scan" to job store "default"
+2025-06-22 01:48:37,057 - INFO - Added job "trigger_scheduled_scan" to job store "default"
+2025-06-22 01:48:37,057 - INFO - Scheduler started
+2025-06-22 01:48:37,057 - INFO - Scheduled scans initialized.
+2025-06-22 01:48:37,057 - WARNING -  * Debugger is active!
+2025-06-22 01:48:37,067 - INFO -  * Debugger PIN: 460-397-792
+2025-06-22 01:48:37,077 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:37] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:48:37,078 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:37] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:48:37,081 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:37] "GET /socket.io/?EIO=4&transport=polling&t=PUKhU_c HTTP/1.1" 200 -
+2025-06-22 01:48:37,084 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:37] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:48:37,085 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:37] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:48:37,102 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:37] "GET / HTTP/1.1" 200 -
+2025-06-22 01:48:37,233 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:37] "GET /static/styles.css HTTP/1.1" 200 -
+2025-06-22 01:48:37,241 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:37] "GET /static/script.js HTTP/1.1" 200 -
+2025-06-22 01:48:37,411 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:37] "GET /socket.io/?EIO=4&transport=polling&t=PUKhVCX HTTP/1.1" 200 -
+2025-06-22 01:48:37,412 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:37] "GET /offline/quarantine/list HTTP/1.1" 200 -
+2025-06-22 01:48:37,413 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:37] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:48:37,420 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:37] "POST /socket.io/?EIO=4&transport=polling&t=PUKhVCh&sid=ThsoKFAwDfrDxIrFAAAB HTTP/1.1" 200 -
+2025-06-22 01:48:37,426 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:37] "GET /socket.io/?EIO=4&transport=polling&t=PUKhVCh.0&sid=ThsoKFAwDfrDxIrFAAAB HTTP/1.1" 200 -
+2025-06-22 01:48:37,609 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:37] "GET /static/favicon.png HTTP/1.1" 200 -
+2025-06-22 01:48:39,422 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:39] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:48:39,422 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:39] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:48:41,410 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:41] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:48:41,417 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:41] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:48:42,413 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:42] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:48:43,421 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:43] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:48:43,421 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:43] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:48:43,719 - INFO - Triggering scheduled quick scan.
+2025-06-22 01:48:43,719 - INFO - Quick scan configured for paths: []
+2025-06-22 01:48:43,719 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:43] "POST /offline/schedule/trigger HTTP/1.1" 200 -
+2025-06-22 01:48:44,946 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:44] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:48:45,410 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:45] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:48:45,418 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:45] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:48:47,409 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:47] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:48:47,416 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:47] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:48:47,417 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:47] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:48:49,421 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:49] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:48:49,456 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:49] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:48:51,411 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:51] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:48:51,418 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:51] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:48:52,411 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:52] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:48:53,418 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:53] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:48:53,419 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:53] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:48:55,416 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:55] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:48:55,417 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:55] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:48:56,232 - INFO - Triggering scheduled quick scan.
+2025-06-22 01:48:56,232 - INFO - Quick scan configured for paths: []
+2025-06-22 01:48:56,232 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:56] "POST /offline/schedule/trigger HTTP/1.1" 200 -
+2025-06-22 01:48:57,218 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:57] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:48:57,413 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:57] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:48:57,413 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:57] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:48:57,413 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:57] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:48:58,708 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:58] "GET /socket.io/?EIO=4&transport=websocket&sid=ThsoKFAwDfrDxIrFAAAB HTTP/1.1" 200 -
+2025-06-22 01:48:58,708 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:58] "GET / HTTP/1.1" 200 -
+2025-06-22 01:48:58,740 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:58] "GET /static/styles.css HTTP/1.1" 200 -
+2025-06-22 01:48:58,741 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:58] "GET /static/script.js HTTP/1.1" 200 -
+2025-06-22 01:48:59,152 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:59] "GET /socket.io/?EIO=4&transport=polling&t=PUKhaWD HTTP/1.1" 200 -
+2025-06-22 01:48:59,153 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:59] "GET /offline/quarantine/list HTTP/1.1" 200 -
+2025-06-22 01:48:59,156 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:59] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:48:59,161 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:59] "POST /socket.io/?EIO=4&transport=polling&t=PUKhaWL&sid=AhGSrgdJ2QU-kHCYAAAD HTTP/1.1" 200 -
+2025-06-22 01:48:59,164 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:59] "GET /socket.io/?EIO=4&transport=polling&t=PUKhaWM&sid=AhGSrgdJ2QU-kHCYAAAD HTTP/1.1" 200 -
+2025-06-22 01:48:59,339 - INFO - 127.0.0.1 - - [22/Jun/2025 01:48:59] "GET /static/favicon.png HTTP/1.1" 200 -
+2025-06-22 01:49:00,231 - INFO - Triggering scheduled quick scan.
+2025-06-22 01:49:00,231 - INFO - Quick scan configured for paths: []
+2025-06-22 01:49:00,231 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:00] "POST /offline/schedule/trigger HTTP/1.1" 200 -
+2025-06-22 01:49:01,314 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:01] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:49:01,319 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:01] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:49:01,321 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:01] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:49:02,256 - INFO - Triggering scheduled quick scan.
+2025-06-22 01:49:02,257 - INFO - Quick scan configured for paths: []
+2025-06-22 01:49:02,257 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:02] "POST /offline/schedule/trigger HTTP/1.1" 200 -
+2025-06-22 01:49:03,010 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:03] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:49:03,150 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:03] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:49:03,150 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:03] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:49:04,150 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:04] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:49:05,151 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:05] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:49:05,156 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:05] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:49:05,392 - INFO - Triggering scheduled full scan.
+2025-06-22 01:49:05,392 - INFO - Full scan configured for path: ['C:\\'] with exclusions.
+2025-06-22 01:49:07,163 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:07] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:49:07,163 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:07] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:49:09,168 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:09] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:49:09,170 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:09] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:49:09,171 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:09] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:49:10,014 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:10] "POST /offline/schedule/trigger HTTP/1.1" 200 -
+2025-06-22 01:49:11,534 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:11] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:49:11,592 - ERROR - Failed to quarantine C:\$SysReset\Scratch\csrss.exe: [WinError 5] Access is denied: 'C:\\$SysReset\\Scratch\\csrss.exe'
+2025-06-22 01:49:11,609 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:11] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:11,634 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:11] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:49:11,660 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:11] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:49:12,009 - INFO - Offline scan paused.
+2025-06-22 01:49:12,009 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:12] "POST /offline/toggle-pause HTTP/1.1" 200 -
+2025-06-22 01:49:12,050 - INFO - Quarantined C:\Users\msi\.conda\pkgs\alembic-1.13.3-py312haa95532_0\Scripts\alembic.exe as c25b21a3-6811-4611-a948-9fd67dce7533
+2025-06-22 01:49:12,167 - INFO - Offline scan resumed.
+2025-06-22 01:49:12,167 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:12] "POST /offline/toggle-pause HTTP/1.1" 200 -
+2025-06-22 01:49:12,190 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:12] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:12,197 - INFO - Quarantined C:\Users\msi\setup.exe as 732e840a-a582-4ff9-b753-66d737c9fef2
+2025-06-22 01:49:12,550 - INFO - Quarantined C:\Users\msi\.conda\pkgs\conda-24.11.3-py312haa95532_0\Lib\site-packages\conda\shell\cli-64.exe as ac3d0b2c-2282-4ab2-bd61-c31db3ebcc32
+2025-06-22 01:49:12,920 - INFO - Quarantined C:\Users\msi\.conda\pkgs\conda-24.11.3-py312haa95532_0\Scripts\conda.exe as 6c5c27b6-e213-432b-8cdf-aae14d27160f
+2025-06-22 01:49:13,099 - INFO - Quarantined C:\Users\msi\.conda\pkgs\mako-1.2.3-py312haa95532_0\Scripts\mako-render.exe as 9b52c451-32c6-47ba-89c2-862088554590
+2025-06-22 01:49:13,149 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:13] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:49:13,166 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:13] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:49:13,226 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:13] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:13,235 - INFO - Offline scan paused.
+2025-06-22 01:49:13,235 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:13] "POST /offline/toggle-pause HTTP/1.1" 200 -
+2025-06-22 01:49:14,158 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:14] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:49:14,184 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:14] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:15,151 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:15] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:49:15,155 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:15] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:49:15,184 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:15] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:16,540 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:16] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:16,553 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:16] "POST /offline/quarantine/restore-all HTTP/1.1" 200 -
+2025-06-22 01:49:16,557 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:16] "GET /offline/quarantine/list HTTP/1.1" 200 -
+2025-06-22 01:49:18,461 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:18] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:49:18,464 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:18] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:49:18,467 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:18] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:19,152 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:19] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:49:19,153 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:19] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:49:19,156 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:19] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:49:19,187 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:19] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:20,186 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:20] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:21,150 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:21] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:49:21,150 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:21] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:49:21,184 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:21] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:22,193 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:22] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:23,153 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:23] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:49:23,156 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:23] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:49:23,180 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:23] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:24,156 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:24] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:49:24,182 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:24] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:25,158 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:25] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:49:25,158 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:25] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:49:25,183 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:25] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:26,182 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:26] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:27,152 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:27] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:49:27,152 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:27] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:49:27,180 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:27] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:28,183 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:28] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:29,164 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:29] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:49:29,166 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:29] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:49:29,168 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:29] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:49:29,187 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:29] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:30,184 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:30] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:31,159 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:31] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:49:31,159 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:31] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:49:31,184 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:31] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:32,184 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:32] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:33,164 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:33] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:49:33,164 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:33] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:49:33,183 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:33] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:34,155 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:34] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:49:34,182 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:34] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:35,151 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:35] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:49:35,158 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:35] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:49:35,182 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:35] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:36,179 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:36] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:37,154 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:37] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:49:37,154 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:37] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:49:37,187 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:37] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:38,194 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:38] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:39,158 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:39] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:49:39,158 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:39] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:49:39,163 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:39] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:49:39,185 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:39] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:40,180 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:40] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:41,163 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:41] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:49:41,163 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:41] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:49:41,183 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:41] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:42,182 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:42] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:43,167 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:43] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:49:43,170 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:43] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:49:43,181 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:43] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:44,153 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:44] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:49:44,180 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:44] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:45,153 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:45] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:49:45,153 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:45] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:49:45,179 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:45] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:46,176 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:46] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:47,156 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:47] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:49:47,156 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:47] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:49:47,180 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:47] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:48,185 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:48] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:49,154 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:49] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:49:49,154 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:49] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:49:49,154 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:49] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:49:49,184 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:49] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:50,183 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:50] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:51,164 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:51] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:49:51,164 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:51] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:49:51,182 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:51] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:52,180 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:52] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:53,151 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:53] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:49:53,158 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:53] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:49:53,180 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:53] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:54,153 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:54] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:49:54,179 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:54] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:55,154 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:55] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:49:55,154 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:55] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:49:55,180 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:55] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:56,191 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:56] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:57,158 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:57] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:49:57,158 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:57] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:49:57,180 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:57] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:58,185 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:58] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:49:59,164 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:59] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:49:59,165 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:59] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:49:59,166 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:59] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:49:59,183 - INFO - 127.0.0.1 - - [22/Jun/2025 01:49:59] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:00,182 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:00] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:01,149 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:01] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:50:01,157 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:01] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:50:01,180 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:01] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:02,188 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:02] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:03,152 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:03] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:50:03,152 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:03] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:50:03,187 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:03] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:04,152 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:04] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:50:04,176 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:04] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:05,155 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:05] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:50:05,155 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:05] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:50:05,184 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:05] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:06,182 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:06] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:07,159 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:07] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:50:07,159 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:07] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:50:07,180 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:07] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:08,179 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:08] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:09,164 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:09] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:50:09,164 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:09] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:50:09,164 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:09] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:50:09,180 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:09] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:10,181 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:10] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:11,150 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:11] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:50:11,157 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:11] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:50:11,180 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:11] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:12,179 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:12] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:13,157 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:13] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:50:13,157 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:13] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:50:13,187 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:13] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:14,157 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:14] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:50:14,180 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:14] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:15,157 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:15] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:50:15,157 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:15] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:50:15,184 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:15] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:16,183 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:16] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:17,165 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:17] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:50:17,167 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:17] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:50:17,183 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:17] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:18,180 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:18] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:19,166 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:19] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:50:19,169 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:19] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:50:19,171 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:19] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:50:19,179 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:19] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:20,180 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:20] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:21,152 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:21] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:50:21,159 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:21] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:50:21,181 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:21] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:22,180 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:22] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:23,155 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:23] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:50:23,155 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:23] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:50:23,184 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:23] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:24,159 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:24] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:50:24,184 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:24] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:25,158 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:25] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:50:25,158 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:25] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:50:25,183 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:25] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:26,180 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:26] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:27,164 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:27] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:50:27,164 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:27] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:50:27,181 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:27] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:28,180 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:28] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:29,150 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:29] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:50:29,150 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:29] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:50:29,157 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:29] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:50:29,180 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:29] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:30,180 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:30] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:31,154 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:31] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:50:31,154 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:31] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:50:31,186 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:31] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:32,180 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:32] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:33,157 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:33] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:50:33,157 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:33] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:50:33,184 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:33] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:34,156 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:34] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:50:34,181 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:34] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:35,165 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:35] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:50:35,165 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:35] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:50:35,183 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:35] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:36,181 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:36] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:37,162 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:37] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:50:37,162 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:37] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:50:37,181 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:37] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:38,180 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:38] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:39,151 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:39] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:50:39,151 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:39] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:50:39,151 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:39] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:50:39,177 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:39] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:40,185 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:40] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:41,151 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:41] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:50:41,155 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:41] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:50:41,185 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:41] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:42,180 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:42] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:43,160 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:43] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:50:43,161 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:43] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:50:43,180 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:43] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:44,152 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:44] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:50:44,181 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:44] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:45,154 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:45] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:50:45,154 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:45] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:50:45,180 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:45] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:45,795 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:45] "POST /offline/scan-directory HTTP/1.1" 200 -
+2025-06-22 01:50:46,798 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:46] "GET /offline/status/c4769a54-1261-4af5-bd23-2ad2f12354ea HTTP/1.1" 200 -
+2025-06-22 01:50:47,152 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:47] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:50:47,155 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:47] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:50:47,801 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:47] "GET /offline/status/c4769a54-1261-4af5-bd23-2ad2f12354ea HTTP/1.1" 200 -
+2025-06-22 01:50:48,801 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:48] "GET /offline/status/c4769a54-1261-4af5-bd23-2ad2f12354ea HTTP/1.1" 200 -
+2025-06-22 01:50:49,154 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:49] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:50:49,154 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:49] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:50:49,160 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:49] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:50:50,169 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:50] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:51,164 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:51] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:50:51,164 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:51] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:50:51,164 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:51] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:52,170 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:52] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:53,154 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:53] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:50:53,154 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:53] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:50:53,172 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:53] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:54,153 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:54] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:50:54,169 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:54] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:54,568 - INFO - Offline scan resumed.
+2025-06-22 01:50:54,568 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:54] "POST /offline/toggle-pause HTTP/1.1" 200 -
+2025-06-22 01:50:55,156 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:55] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:50:55,165 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:55] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:50:55,169 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:55] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:56,180 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:56] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:57,153 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:57] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:50:57,160 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:57] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:50:57,182 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:57] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:58,215 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:58] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:59,158 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:59] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:50:59,174 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:59] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:50:59,182 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:59] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:50:59,215 - INFO - 127.0.0.1 - - [22/Jun/2025 01:50:59] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:51:00,206 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:00] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:00,560 - INFO - Quarantined C:\Users\msi\.vscode\extensions\ms-python.debugpy-2025.8.0-win32-x64\bundled\libs\debugpy\_vendored\pydevd\pydevd_attach_to_process\inject_dll_x86.exe as b7376f6c-914b-4985-8112-78c1649d9bb6
+2025-06-22 01:51:00,716 - INFO - Quarantined C:\Users\msi\.nuget\packages\nupengl.core.redist\0.1.0.1\build\native\bin\Win32\freeglut.dll as 0c6cca0c-e4ed-4d39-a418-43f513de568c
+2025-06-22 01:51:00,733 - INFO - Quarantined C:\Users\msi\.nuget\packages\nupengl.core.redist\0.1.0.1\build\native\bin\Win32\glew32.dll as 52688fc5-1f72-4267-9569-9d6ff7b4170d
+2025-06-22 01:51:01,234 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:01] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:51:01,240 - INFO - Quarantined C:\Users\msi\AppData\Local\Discord\app-1.0.9196\modules\discord_modules-1\discord_modules\71ca763c0c7965\discord_aegis_x64.dll as 99b8a949-9b65-4747-9223-1b25d8e9bee7
+2025-06-22 01:51:01,382 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:01] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:51:01,471 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:01] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:01,504 - INFO - Quarantined C:\Users\msi\AppData\Local\Discord\app-1.0.9196\modules\discord_voice_filters-1\discord_voice_filters\api-ms-win-core-interlocked-l1-1-0.dll as c2383baa-6de9-44d2-9a13-1bde564274ca
+2025-06-22 01:51:02,762 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:02] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:03,345 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:03] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:51:03,352 - INFO - Quarantined C:\Users\msi\AppData\Local\Discord\app-1.0.9196\modules\discord_voice_filters-1\discord_voice_filters\api-ms-win-crt-private-l1-1-0.dll as 53130682-f03a-43c1-8c34-e149ca9e1617
+2025-06-22 01:51:03,396 - INFO - Quarantined C:\Users\msi\AppData\Local\Discord\app-1.0.9196\modules\discord_voice_filters-1\discord_voice_filters\api-ms-win-core-datetime-l1-1-0.dll as 3dcc4491-b091-4182-b1f1-853066c73290
+2025-06-22 01:51:03,413 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:03] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:03,453 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:03] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:51:03,812 - INFO - Quarantined C:\Users\msi\AppData\Local\Discord\app-1.0.9196\modules\discord_voice_filters-1\discord_voice_filters\msvcp140.dll as 984ca03a-ff70-4715-8212-3ee81eed548b
+2025-06-22 01:51:04,243 - INFO - Quarantined C:\Users\msi\AppData\Local\Discord\app-1.0.9196\modules\discord_voice_filters-1\discord_voice_filters\msvcp140_1.dll as a9d3deb1-bcae-4a0c-997a-b32d014bd282
+2025-06-22 01:51:04,276 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:04] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:51:04,370 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:04] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:04,661 - INFO - Quarantined C:\Users\msi\AppData\Local\Discord\app-1.0.9196\modules\discord_voice_filters-1\discord_voice_filters\vcruntime140_1.dll as f414d5dc-ab7e-47ab-aa34-17855be67849
+2025-06-22 01:51:05,225 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:05] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:51:05,243 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:05] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:51:05,402 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:05] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:05,443 - INFO - Quarantined C:\Users\msi\AppData\Local\Google\Chrome\User Data\SwReporter\107.294.200\edls_64.dll as 8986c733-4b2b-4b24-95f0-87aa558d3023
+2025-06-22 01:51:05,609 - INFO - Quarantined C:\Users\msi\AppData\Local\Microsoft\Edge\User Data\Domain Actions\3.0.0.14\domain_actions.dll as f461fa4b-bc61-4675-8306-3a34795910c4
+2025-06-22 01:51:05,687 - INFO - Quarantined C:\Users\msi\AppData\Local\Google\Chrome\User Data\SwReporter\107.294.200\em002_64.dll as 95951187-b64a-4cc6-b862-383bade3fe27
+2025-06-22 01:51:05,745 - INFO - Quarantined C:\Users\msi\AppData\Local\Microsoft\TeamsMeetingAdd-in\1.25.14205\x64\System.Net.Http.Formatting.dll as 955d659c-77d9-477f-93bc-1ae6fac84d92
+2025-06-22 01:51:05,770 - INFO - Quarantined C:\Users\msi\AppData\Local\Google\Chrome\User Data\MediaFoundationWidevineCdm\x64\1.0.2738.0\Google.Widevine.CDM.dll as 56e7abf3-f6e6-45c2-ab85-70e5f5b453ba
+2025-06-22 01:51:05,777 - ERROR - Feature extraction failed for C:\Users\msi\AppData\Local\Microsoft\WindowsApps\ms-teams.exe: [Errno 22] Invalid argument: 'C:\\Users\\msi\\AppData\\Local\\Microsoft\\WindowsApps\\ms-teams.exe'
+2025-06-22 01:51:05,779 - ERROR - Feature extraction failed for C:\Users\msi\AppData\Local\Microsoft\WindowsApps\ms-teamsupdate.exe: [Errno 22] Invalid argument: 'C:\\Users\\msi\\AppData\\Local\\Microsoft\\WindowsApps\\ms-teamsupdate.exe'
+2025-06-22 01:51:05,782 - ERROR - Feature extraction failed for C:\Users\msi\AppData\Local\Microsoft\WindowsApps\ms-teams_autostarter.exe: [Errno 22] Invalid argument: 'C:\\Users\\msi\\AppData\\Local\\Microsoft\\WindowsApps\\ms-teams_autostarter.exe'
+2025-06-22 01:51:05,791 - ERROR - Feature extraction failed for C:\Users\msi\AppData\Local\Microsoft\WindowsApps\python.exe: [Errno 22] Invalid argument: 'C:\\Users\\msi\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe'
+2025-06-22 01:51:05,805 - ERROR - Feature extraction failed for C:\Users\msi\AppData\Local\Microsoft\WindowsApps\python3.exe: [Errno 22] Invalid argument: 'C:\\Users\\msi\\AppData\\Local\\Microsoft\\WindowsApps\\python3.exe'
+2025-06-22 01:51:05,814 - ERROR - Feature extraction failed for C:\Users\msi\AppData\Local\Microsoft\WindowsApps\winget.exe: [Errno 22] Invalid argument: 'C:\\Users\\msi\\AppData\\Local\\Microsoft\\WindowsApps\\winget.exe'
+2025-06-22 01:51:05,821 - ERROR - Feature extraction failed for C:\Users\msi\AppData\Local\Microsoft\WindowsApps\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\python.exe: [Errno 22] Invalid argument: 'C:\\Users\\msi\\AppData\\Local\\Microsoft\\WindowsApps\\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\\python.exe'
+2025-06-22 01:51:05,821 - INFO - Quarantined C:\Users\msi\AppData\Local\Microsoft\TeamsMeetingAdd-in\1.25.14205\x64\cs-CZ\Microsoft.Teams.MeetingAddin.resources.dll as 0703ceed-5bc5-4a45-b8b1-9e25dba1a9d7
+2025-06-22 01:51:05,825 - ERROR - Feature extraction failed for C:\Users\msi\AppData\Local\Microsoft\WindowsApps\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\python3.exe: [Errno 22] Invalid argument: 'C:\\Users\\msi\\AppData\\Local\\Microsoft\\WindowsApps\\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\\python3.exe'
+2025-06-22 01:51:05,828 - ERROR - Feature extraction failed for C:\Users\msi\AppData\Local\Microsoft\WindowsApps\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\winget.exe: [Errno 22] Invalid argument: 'C:\\Users\\msi\\AppData\\Local\\Microsoft\\WindowsApps\\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\\winget.exe'
+2025-06-22 01:51:05,829 - INFO - Quarantined C:\Users\msi\AppData\Local\Microsoft\TeamsMeetingAdd-in\1.25.14205\x86\fr-FR\Microsoft.Teams.MeetingAddin.resources.dll as 70c423b1-e025-47c6-9bd0-4e3dbf9fa542
+2025-06-22 01:51:05,832 - INFO - Quarantined C:\Users\msi\AppData\Local\Microsoft\TeamsMeetingAdd-in\1.25.14205\x86\vcruntime140.dll as b15fb3e0-b624-4ff7-82fe-285f59798e77
+2025-06-22 01:51:05,832 - ERROR - Feature extraction failed for C:\Users\msi\AppData\Local\Microsoft\WindowsApps\Microsoft.XboxGamingOverlay_8wekyb3d8bbwe\GameBarElevatedFT_Alias.exe: [Errno 22] Invalid argument: 'C:\\Users\\msi\\AppData\\Local\\Microsoft\\WindowsApps\\Microsoft.XboxGamingOverlay_8wekyb3d8bbwe\\GameBarElevatedFT_Alias.exe'
+2025-06-22 01:51:05,832 - ERROR - Feature extraction failed for C:\Users\msi\AppData\Local\Microsoft\WindowsApps\MicrosoftCorporationII.WindowsSubsystemForLinux_8wekyb3d8bbwe\wsl.exe: [Errno 22] Invalid argument: 'C:\\Users\\msi\\AppData\\Local\\Microsoft\\WindowsApps\\MicrosoftCorporationII.WindowsSubsystemForLinux_8wekyb3d8bbwe\\wsl.exe'
+2025-06-22 01:51:05,833 - ERROR - Feature extraction failed for C:\Users\msi\AppData\Local\Microsoft\WindowsApps\MicrosoftCorporationII.WindowsSubsystemForLinux_8wekyb3d8bbwe\bash.exe: [Errno 22] Invalid argument: 'C:\\Users\\msi\\AppData\\Local\\Microsoft\\WindowsApps\\MicrosoftCorporationII.WindowsSubsystemForLinux_8wekyb3d8bbwe\\bash.exe'
+2025-06-22 01:51:05,836 - ERROR - Feature extraction failed for C:\Users\msi\AppData\Local\Microsoft\WindowsApps\MicrosoftCorporationII.WindowsSubsystemForLinux_8wekyb3d8bbwe\wslconfig.exe: [Errno 22] Invalid argument: 'C:\\Users\\msi\\AppData\\Local\\Microsoft\\WindowsApps\\MicrosoftCorporationII.WindowsSubsystemForLinux_8wekyb3d8bbwe\\wslconfig.exe'
+2025-06-22 01:51:05,843 - ERROR - Feature extraction failed for C:\Users\msi\AppData\Local\Microsoft\WindowsApps\MSTeams_8wekyb3d8bbwe\ms-teams.exe: [Errno 22] Invalid argument: 'C:\\Users\\msi\\AppData\\Local\\Microsoft\\WindowsApps\\MSTeams_8wekyb3d8bbwe\\ms-teams.exe'
+2025-06-22 01:51:05,845 - ERROR - Feature extraction failed for C:\Users\msi\AppData\Local\Microsoft\WindowsApps\MSTeams_8wekyb3d8bbwe\ms-teamsupdate.exe: [Errno 22] Invalid argument: 'C:\\Users\\msi\\AppData\\Local\\Microsoft\\WindowsApps\\MSTeams_8wekyb3d8bbwe\\ms-teamsupdate.exe'
+2025-06-22 01:51:05,846 - ERROR - Feature extraction failed for C:\Users\msi\AppData\Local\Microsoft\WindowsApps\MSTeams_8wekyb3d8bbwe\ms-teams_autostarter.exe: [Errno 22] Invalid argument: 'C:\\Users\\msi\\AppData\\Local\\Microsoft\\WindowsApps\\MSTeams_8wekyb3d8bbwe\\ms-teams_autostarter.exe'
+2025-06-22 01:51:05,848 - INFO - Quarantined C:\Users\msi\AppData\Local\Microsoft\Edge\User Data\Well Known Domains\1.2.0.0\well_known_domains.dll as 8b38add3-c9f6-48ad-8e02-b8f5a4107d2d
+2025-06-22 01:51:07,357 - INFO - Quarantined C:\Users\msi\AppData\Local\Microsoft\TeamsMeetingAdd-in\1.25.14205\x86\nn-NO\Microsoft.Teams.MeetingAddin.resources.dll as 798d0575-cb93-4796-9df9-91e8ee3b0130
+2025-06-22 01:51:07,682 - INFO - Quarantined C:\Users\msi\AppData\Local\Microsoft\TeamsMeetingAdd-in\1.25.14205\x86\ro-RO\Microsoft.Teams.MeetingAddin.resources.dll as 0e7de2f6-dfa3-40a6-9eb8-7ee612ecfbae
+2025-06-22 01:51:07,782 - INFO - Quarantined C:\Users\msi\AppData\Local\Microsoft\TeamsMeetingAdd-in\1.25.14205\x86\lv-LV\Microsoft.Teams.MeetingAddin.resources.dll as 3cbf5eaf-54a0-4298-b4e6-07482bc744e9
+2025-06-22 01:51:07,832 - INFO - Quarantined C:\Users\msi\AppData\Local\Google\Chrome\User Data\screen_ai\138.4\chrome_screen_ai.dll as 2e3fb0af-0b90-4900-8efe-228a67d696ab
+2025-06-22 01:51:07,863 - INFO - Quarantined C:\Users\msi\AppData\Local\Microsoft\TeamsMeetingAdd-in\1.25.14205\x86\it-IT\Microsoft.Teams.MeetingAddin.resources.dll as db91279f-ee41-4d24-9c5b-3cdbcf1925de
+2025-06-22 01:51:07,867 - INFO - Quarantined C:\Users\msi\AppData\Local\Microsoft\TeamsMeetingAdd-in\1.25.14205\x64\OneAuth.dll as 21790cb9-5c4f-4a1b-8c91-1b74b41add27
+2025-06-22 01:51:07,921 - INFO - Quarantined C:\Users\msi\AppData\Local\Microsoft\TeamsMeetingAdd-in\1.25.14205\x86\sv-SE\Microsoft.Teams.MeetingAddin.resources.dll as c4644baf-2f88-44a1-a26a-021e39ac8892
+2025-06-22 01:51:08,005 - INFO - Quarantined C:\Users\msi\AppData\Local\Package Cache\{1da2e09b-199c-4def-9a99-93a8c1b8ddf2}\python-3.11.9-amd64.exe as bc91c1cd-cfe9-41ac-a0b3-fc6277d7d9e6
+2025-06-22 01:51:08,073 - INFO - Quarantined C:\Users\msi\AppData\Local\NVIDIA Corporation\NVIDIA app\NvBackend\ApplicationOntology\OAWrapper.exe as c9c5178e-21fc-4afd-b1c3-1a72e3bc44a6
+2025-06-22 01:51:08,149 - INFO - Quarantined C:\Users\msi\AppData\Local\NVIDIA Corporation\NVIDIA app\CefCache\WidevineCdm\4.10.2891.0\_platform_specific\win_x64\widevinecdm.dll as 70054bfe-6eaa-4325-8f9c-2cda0083649c
+2025-06-22 01:51:08,164 - INFO - Quarantined C:\Users\msi\AppData\Local\NVIDIA Corporation\NVIDIA app\NvBackend\DAO\6fa626049bc4fab52334696e6e4a1f1ea0c53cda1c0d643f4977969ffb5d6916\Ontology64.dll as 9c4e9dad-8124-456f-8560-16af04247152
+2025-06-22 01:51:09,235 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:09] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:09,298 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:09] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:51:09,338 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:09] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:51:09,610 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:09] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:51:09,842 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:09] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:09,963 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:09] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:51:10,080 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:10] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:51:10,217 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:10] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:11,319 - INFO - Quarantined C:\Users\msi\AppData\Local\Packages\MSTeams_8wekyb3d8bbwe\LocalCache\Microsoft\MSTeams\EBWebView\Domain Actions\3.0.0.14\domain_actions.dll as 4ed83ee6-0c9d-4c6e-a1f0-9b42fa6711b7
+2025-06-22 01:51:11,334 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:11] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:51:11,495 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:11] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:51:11,606 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:11] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:12,150 - ERROR - Failed to auto-restore b7376f6c-914b-4985-8112-78c1649d9bb6: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\b7376f6c-914b-4985-8112-78c1649d9bb6.quarantined'
+2025-06-22 01:51:12,197 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:12] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:12,204 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\python3.dll as 688c9bc9-c121-413e-9b31-1694e46d604a
+2025-06-22 01:51:12,237 - ERROR - Failed to auto-restore 52688fc5-1f72-4267-9569-9d6ff7b4170d: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\52688fc5-1f72-4267-9569-9d6ff7b4170d.quarantined'
+2025-06-22 01:51:12,302 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:12] "POST /offline/quarantine/restore-all HTTP/1.1" 200 -
+2025-06-22 01:51:12,370 - ERROR - Failed to auto-restore 99b8a949-9b65-4747-9223-1b25d8e9bee7: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\99b8a949-9b65-4747-9223-1b25d8e9bee7.quarantined'
+2025-06-22 01:51:12,371 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\python.exe as a8a91ca6-694c-48e6-ab50-e521da5dbc86
+2025-06-22 01:51:12,406 - ERROR - Failed to auto-restore c2383baa-6de9-44d2-9a13-1bde564274ca: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\c2383baa-6de9-44d2-9a13-1bde564274ca.quarantined'
+2025-06-22 01:51:12,447 - ERROR - Failed to auto-restore 3dcc4491-b091-4182-b1f1-853066c73290: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\3dcc4491-b091-4182-b1f1-853066c73290.quarantined'
+2025-06-22 01:51:12,449 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\pythonw.exe as 854a8554-1077-44f1-a1fe-f13343ee4f5e
+2025-06-22 01:51:12,469 - ERROR - Failed to auto-restore 984ca03a-ff70-4715-8212-3ee81eed548b: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\984ca03a-ff70-4715-8212-3ee81eed548b.quarantined'
+2025-06-22 01:51:12,495 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\vcruntime140.dll as c7005fa2-6080-4865-823c-84d776afa5e7
+2025-06-22 01:51:12,507 - ERROR - Failed to auto-restore a9d3deb1-bcae-4a0c-997a-b32d014bd282: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\a9d3deb1-bcae-4a0c-997a-b32d014bd282.quarantined'
+2025-06-22 01:51:12,525 - ERROR - Failed to auto-restore f414d5dc-ab7e-47ab-aa34-17855be67849: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\f414d5dc-ab7e-47ab-aa34-17855be67849.quarantined'
+2025-06-22 01:51:12,528 - INFO - Quarantined C:\Users\msi\AppData\Local\Packages\MSTeams_8wekyb3d8bbwe\LocalCache\Microsoft\MSTeams\EBWebView\Speech Recognition\1.15.0.1\Microsoft.CognitiveServices.Speech.core.dll as 46a9216d-1192-4f0c-97c6-1ba28ff709a8
+2025-06-22 01:51:12,542 - ERROR - Failed to auto-restore 8986c733-4b2b-4b24-95f0-87aa558d3023: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\8986c733-4b2b-4b24-95f0-87aa558d3023.quarantined'
+2025-06-22 01:51:12,603 - ERROR - Failed to auto-restore f461fa4b-bc61-4675-8306-3a34795910c4: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\f461fa4b-bc61-4675-8306-3a34795910c4.quarantined'
+2025-06-22 01:51:12,622 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\vcruntime140_1.dll as ac3a5cf3-9683-433c-b837-06a36d4d3d99
+2025-06-22 01:51:12,700 - ERROR - Failed to auto-restore 95951187-b64a-4cc6-b862-383bade3fe27: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\95951187-b64a-4cc6-b862-383bade3fe27.quarantined'
+2025-06-22 01:51:14,475 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\python311.dll as 039cc5ab-90cd-4d5f-a218-b64ead62dac0
+2025-06-22 01:51:14,516 - ERROR - Failed to auto-restore 56e7abf3-f6e6-45c2-ab85-70e5f5b453ba: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\56e7abf3-f6e6-45c2-ab85-70e5f5b453ba.quarantined'
+2025-06-22 01:51:14,531 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\DLLs\libssl-3.dll as 7d0df193-2b11-4614-81bd-1f8793be5425
+2025-06-22 01:51:14,547 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:14] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:51:14,600 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:14] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:51:14,600 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\DLLs\libffi-8.dll as 87fdc4f5-ba3a-46a0-a28e-ec7d76443948
+2025-06-22 01:51:14,759 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:14] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:14,775 - ERROR - Failed to auto-restore 8b38add3-c9f6-48ad-8e02-b8f5a4107d2d: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\8b38add3-c9f6-48ad-8e02-b8f5a4107d2d.quarantined'
+2025-06-22 01:51:15,974 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:15] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:51:15,982 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:15] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:15,991 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:15] "GET /offline/quarantine/list HTTP/1.1" 200 -
+2025-06-22 01:51:16,008 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:16] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:51:16,441 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:16] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:51:16,698 - ERROR - Failed to auto-restore 21790cb9-5c4f-4a1b-8c91-1b74b41add27: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\21790cb9-5c4f-4a1b-8c91-1b74b41add27.quarantined'
+2025-06-22 01:51:16,718 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:16] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:17,059 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:17] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:17,504 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:17] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:51:17,547 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\DLLs\libcrypto-3.dll as cee25853-937a-4151-8b9e-98dae793432c
+2025-06-22 01:51:17,587 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:17] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:51:17,689 - ERROR - Failed to auto-restore c4644baf-2f88-44a1-a26a-021e39ac8892: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\c4644baf-2f88-44a1-a26a-021e39ac8892.quarantined'
+2025-06-22 01:51:17,728 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:17] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:17,890 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\DLLs\sqlite3.dll as c5b71139-8133-4291-b479-c36cd1d3a38c
+2025-06-22 01:51:18,007 - ERROR - Failed to auto-restore bc91c1cd-cfe9-41ac-a0b3-fc6277d7d9e6: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\bc91c1cd-cfe9-41ac-a0b3-fc6277d7d9e6.quarantined'
+2025-06-22 01:51:18,267 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:18] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:18,299 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas.libs\msvcp140-ef6047a69b174ada5cb2eff1d2bc9a62.dll as d47297eb-2b60-430f-a2c2-42f74b68f97d
+2025-06-22 01:51:18,307 - ERROR - Failed to auto-restore c9c5178e-21fc-4afd-b1c3-1a72e3bc44a6: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\c9c5178e-21fc-4afd-b1c3-1a72e3bc44a6.quarantined'
+2025-06-22 01:51:18,523 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\Lib\site-packages\h5py\hdf5_hl.dll as c06c56b1-acaf-44be-864f-fef97f67244f
+2025-06-22 01:51:18,739 - ERROR - Failed to auto-restore 9c4e9dad-8124-456f-8560-16af04247152: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\9c4e9dad-8124-456f-8560-16af04247152.quarantined'
+2025-06-22 01:51:18,895 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\Lib\site-packages\h5py\zlib.dll as 90192da6-8367-4263-ba1b-2c7b741420eb
+2025-06-22 01:51:19,337 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:19] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:51:19,379 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:19] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:51:19,436 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:19] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:51:20,848 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:20] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:20,887 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:20] "POST /offline/quarantine/restore-all HTTP/1.1" 200 -
+2025-06-22 01:51:21,030 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:21] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:21,468 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy.libs\libopenblas64__v0.3.23-293-gc2f4bdbb-gcc_10_3_0-2bde3a66a51006b2b53eb373ff767a3f.dll as b6fa2bc1-c925-4d5f-98d4-4fa63c40cab5
+2025-06-22 01:51:21,568 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\Lib\site-packages\pip\_vendor\distlib\w64-arm.exe as 2e2244d9-fb1a-4f20-adba-8e2f056e03c4
+2025-06-22 01:51:21,853 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\Lib\site-packages\pyarrow\arrow_dataset.dll as 3dbe2ab1-d572-4d38-82ca-f9f9773ad0b7
+2025-06-22 01:51:22,010 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\Lib\site-packages\pyarrow\arrow_acero.dll as 205c6825-02c3-4e72-9734-57c2417415e1
+2025-06-22 01:51:22,413 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\Lib\site-packages\pyarrow\arrow_python_flight.dll as 1b57a2a1-9a04-4c07-94d6-efb65ed3c1bd
+2025-06-22 01:51:22,614 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\Lib\site-packages\pyarrow\arrow_python.dll as 336abfc8-5f18-41c0-a14d-f4662d80e25e
+2025-06-22 01:51:22,623 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:22] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:51:22,693 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:22] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:51:22,765 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:22] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:22,855 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw_d.exe as f0b36f41-2243-4533-93ab-7dc29268a851
+2025-06-22 01:51:23,230 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:23] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:51:23,231 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:23] "GET /offline/quarantine/list HTTP/1.1" 200 -
+2025-06-22 01:51:23,292 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:23] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:51:23,346 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:23] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:23,497 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\run.exe as 136c0aae-41f4-4e9d-9926-843bed2c27e1
+2025-06-22 01:51:23,566 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\Lib\site-packages\pyarrow.libs\msvcp140-a118642f3ae8774fb9dc223e15c4a52e.dll as b4ad7bbc-4312-4ac2-aebd-d5406581886c
+2025-06-22 01:51:23,916 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\Lib\site-packages\setuptools\cli-arm64.exe as 1e5c8dab-0f8e-4075-acd0-2c1307108315
+2025-06-22 01:51:24,237 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:24] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:24,238 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:24] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:51:24,244 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy.libs\libopenblas_v0.3.20-571-g3dec11c6-gcc_10_3_0-c2315440d6b6cef5037bad648efc8c59.dll as 63a21528-f042-45bc-9dcd-10ffd3f751d7
+2025-06-22 01:51:24,351 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\.libs\msvcp140.dll as 529ae697-828a-4ff7-9b7b-6787617e6831
+2025-06-22 01:51:24,553 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\.libs\vcomp140.dll as e9cb1c36-778b-4440-974d-70b8160cdc13
+2025-06-22 01:51:24,886 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\Lib\site-packages\tensorflow\python\framework\_native_proto_caster.dll as 1b07f5ba-3cbc-43e9-a1d9-29a1f890ccc3
+2025-06-22 01:51:25,298 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\Lib\site-packages\pyarrow\arrow_flight.dll as 0826c8e5-28a4-45c6-b9d7-ec0bd8f7873d
+2025-06-22 01:51:26,239 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\lib\asmjit.dll as 3a6242e4-c0d6-4608-a84e-0286b946017f
+2025-06-22 01:51:26,919 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:26] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:51:26,991 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:26] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:51:29,253 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:29] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:29,444 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:29] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:51:29,588 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:29] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:51:29,635 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:29] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:51:29,880 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:29] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:29,978 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:29] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:51:30,089 - ERROR - Failed to auto-restore b7376f6c-914b-4985-8112-78c1649d9bb6: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\b7376f6c-914b-4985-8112-78c1649d9bb6.quarantined'
+2025-06-22 01:51:30,111 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:30] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:51:30,164 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:30] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:30,222 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:30] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:30,272 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:30] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:30,339 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:30] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:30,343 - ERROR - Failed to auto-restore 52688fc5-1f72-4267-9569-9d6ff7b4170d: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\52688fc5-1f72-4267-9569-9d6ff7b4170d.quarantined'
+2025-06-22 01:51:30,343 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\Scripts\auto-py-to-exe.exe as 6d0ca6fc-cd1e-47ba-8595-93f7eb1c473a
+2025-06-22 01:51:30,546 - ERROR - Failed to auto-restore 99b8a949-9b65-4747-9223-1b25d8e9bee7: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\99b8a949-9b65-4747-9223-1b25d8e9bee7.quarantined'
+2025-06-22 01:51:30,548 - INFO - Quarantined C:\Users\msi\AppData\Local\R\win-library\4.4\ps\libs\x64\ps.dll as 8ff903e8-689c-4642-bff8-6945cbc13f13
+2025-06-22 01:51:30,558 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\Scripts\pyi-bindepend.exe as e64b3361-12f8-4292-abe5-2f0f2906678b
+2025-06-22 01:51:30,560 - ERROR - Failed to auto-restore c2383baa-6de9-44d2-9a13-1bde564274ca: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\c2383baa-6de9-44d2-9a13-1bde564274ca.quarantined'
+2025-06-22 01:51:30,662 - ERROR - Failed to auto-restore 3dcc4491-b091-4182-b1f1-853066c73290: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\3dcc4491-b091-4182-b1f1-853066c73290.quarantined'
+2025-06-22 01:51:30,691 - ERROR - Failed to auto-restore 984ca03a-ff70-4715-8212-3ee81eed548b: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\984ca03a-ff70-4715-8212-3ee81eed548b.quarantined'
+2025-06-22 01:51:30,765 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\Scripts\rst2man.exe as 42d25e2d-b392-440c-a2ad-3e01ddc3841f
+2025-06-22 01:51:30,767 - ERROR - Failed to auto-restore a9d3deb1-bcae-4a0c-997a-b32d014bd282: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\a9d3deb1-bcae-4a0c-997a-b32d014bd282.quarantined'
+2025-06-22 01:51:30,785 - ERROR - Failed to auto-restore f414d5dc-ab7e-47ab-aa34-17855be67849: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\f414d5dc-ab7e-47ab-aa34-17855be67849.quarantined'
+2025-06-22 01:51:30,812 - INFO - Quarantined C:\Users\msi\AppData\Local\R\win-library\4.4\textshaping\libs\x64\textshaping.dll as 87dbcf98-1bf7-4b9e-bab9-c1d32f69309d
+2025-06-22 01:51:30,818 - INFO - Quarantined C:\Users\msi\AppData\Local\Steam\widevine\win-ia32\widevinecdm.dll as e2a0ec90-0999-434d-9b8a-4520821e55ba
+2025-06-22 01:51:30,818 - ERROR - Failed to quarantine C:\Users\msi\AppData\Local\Temp\238B4B2F-BC17-4B2F-96E0-DB0D2A6692A1\CbsProvider.dll: [WinError 5] Access is denied: 'C:\\Users\\msi\\AppData\\Local\\Temp\\238B4B2F-BC17-4B2F-96E0-DB0D2A6692A1\\CbsProvider.dll'
+2025-06-22 01:51:30,820 - ERROR - Failed to auto-restore 8986c733-4b2b-4b24-95f0-87aa558d3023: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\8986c733-4b2b-4b24-95f0-87aa558d3023.quarantined'
+2025-06-22 01:51:30,821 - ERROR - Failed to quarantine C:\Users\msi\AppData\Local\Temp\85B3CB58-6CB9-4836-8DB5-04357CD7F6FB\DismCorePS.dll: [WinError 5] Access is denied: 'C:\\Users\\msi\\AppData\\Local\\Temp\\85B3CB58-6CB9-4836-8DB5-04357CD7F6FB\\DismCorePS.dll'
+2025-06-22 01:51:30,908 - INFO - Quarantined C:\Users\msi\AppData\Local\Programs\Python\Python311\Lib\site-packages\pyarrow\arrow.dll as 253b9211-5472-4894-81a2-2f7111cc71f9
+2025-06-22 01:51:30,911 - ERROR - Failed to auto-restore f461fa4b-bc61-4675-8306-3a34795910c4: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\f461fa4b-bc61-4675-8306-3a34795910c4.quarantined'
+2025-06-22 01:51:31,040 - ERROR - Failed to auto-restore 95951187-b64a-4cc6-b862-383bade3fe27: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\95951187-b64a-4cc6-b862-383bade3fe27.quarantined'
+2025-06-22 01:51:31,056 - ERROR - Failed to quarantine C:\Users\msi\AppData\Local\Temp\4A455595-B0A5-4C7A-9750-0C956890ABF6\DismProv.dll: [WinError 5] Access is denied: 'C:\\Users\\msi\\AppData\\Local\\Temp\\4A455595-B0A5-4C7A-9750-0C956890ABF6\\DismProv.dll'
+2025-06-22 01:51:31,131 - INFO - Quarantined C:\Users\msi\AppData\Local\riot-repair-tool-updater\installer.exe as 17d05ea6-77d3-4d0d-95bb-2c7bf4f94295
+2025-06-22 01:51:31,176 - ERROR - Failed to quarantine C:\Users\msi\AppData\Local\Temp\85B3CB58-6CB9-4836-8DB5-04357CD7F6FB\DismHost.exe: [WinError 5] Access is denied: 'C:\\Users\\msi\\AppData\\Local\\Temp\\85B3CB58-6CB9-4836-8DB5-04357CD7F6FB\\DismHost.exe'
+2025-06-22 01:51:31,188 - ERROR - Failed to auto-restore 56e7abf3-f6e6-45c2-ab85-70e5f5b453ba: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\56e7abf3-f6e6-45c2-ab85-70e5f5b453ba.quarantined'
+2025-06-22 01:51:31,195 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:31] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:51:31,228 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:31] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:51:31,260 - INFO - Quarantined C:\Users\msi\AppData\Local\R\win-library\4.4\readr\libs\x64\readr.dll as 3acd6101-f263-41ea-af9c-4910402d316b
+2025-06-22 01:51:31,272 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:31] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:31,297 - ERROR - Failed to auto-restore 8b38add3-c9f6-48ad-8e02-b8f5a4107d2d: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\8b38add3-c9f6-48ad-8e02-b8f5a4107d2d.quarantined'
+2025-06-22 01:51:31,297 - INFO - Quarantined C:\Users\msi\AppData\Local\Steam\htmlcache\WidevineCdm\4.10.2830.0\_platform_specific\win_x64\widevinecdm.dll as 6b45f906-80e2-4ad2-a3f5-b22020e3c4a6
+2025-06-22 01:51:31,444 - ERROR - Failed to auto-restore 21790cb9-5c4f-4a1b-8c91-1b74b41add27: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\21790cb9-5c4f-4a1b-8c91-1b74b41add27.quarantined'
+2025-06-22 01:51:31,551 - ERROR - Failed to auto-restore c4644baf-2f88-44a1-a26a-021e39ac8892: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\c4644baf-2f88-44a1-a26a-021e39ac8892.quarantined'
+2025-06-22 01:51:31,569 - ERROR - Failed to auto-restore bc91c1cd-cfe9-41ac-a0b3-fc6277d7d9e6: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\bc91c1cd-cfe9-41ac-a0b3-fc6277d7d9e6.quarantined'
+2025-06-22 01:51:31,577 - ERROR - Failed to auto-restore c9c5178e-21fc-4afd-b1c3-1a72e3bc44a6: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\c9c5178e-21fc-4afd-b1c3-1a72e3bc44a6.quarantined'
+2025-06-22 01:51:31,611 - ERROR - Failed to auto-restore 9c4e9dad-8124-456f-8560-16af04247152: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\9c4e9dad-8124-456f-8560-16af04247152.quarantined'
+2025-06-22 01:51:31,617 - ERROR - Failed to quarantine C:\Users\msi\AppData\Local\Temp\85B3CB58-6CB9-4836-8DB5-04357CD7F6FB\LogProvider.dll: [WinError 5] Access is denied: 'C:\\Users\\msi\\AppData\\Local\\Temp\\85B3CB58-6CB9-4836-8DB5-04357CD7F6FB\\LogProvider.dll'
+2025-06-22 01:51:31,619 - ERROR - Failed to quarantine C:\Users\msi\AppData\Local\Temp\85B3CB58-6CB9-4836-8DB5-04357CD7F6FB\DismProv.dll: [WinError 5] Access is denied: 'C:\\Users\\msi\\AppData\\Local\\Temp\\85B3CB58-6CB9-4836-8DB5-04357CD7F6FB\\DismProv.dll'
+2025-06-22 01:51:31,628 - ERROR - Failed to auto-restore 4ed83ee6-0c9d-4c6e-a1f0-9b42fa6711b7: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\4ed83ee6-0c9d-4c6e-a1f0-9b42fa6711b7.quarantined'
+2025-06-22 01:51:31,659 - ERROR - Failed to quarantine C:\Users\msi\AppData\Local\Temp\85B3CB58-6CB9-4836-8DB5-04357CD7F6FB\OSProvider.dll: [WinError 5] Access is denied: 'C:\\Users\\msi\\AppData\\Local\\Temp\\85B3CB58-6CB9-4836-8DB5-04357CD7F6FB\\OSProvider.dll'
+2025-06-22 01:51:31,893 - ERROR - Failed to quarantine C:\Users\msi\AppData\Local\Temp\974A3DF2-F6B6-4FCA-8A78-4DDCD2C56623\DismHost.exe: [WinError 5] Access is denied: 'C:\\Users\\msi\\AppData\\Local\\Temp\\974A3DF2-F6B6-4FCA-8A78-4DDCD2C56623\\DismHost.exe'
+2025-06-22 01:51:32,204 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:32] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:32,269 - ERROR - Failed to quarantine C:\Users\msi\AppData\Local\Temp\BBB1E18B-2FA8-47D8-A926-05D7E11535BF\DismHost.exe: [WinError 5] Access is denied: 'C:\\Users\\msi\\AppData\\Local\\Temp\\BBB1E18B-2FA8-47D8-A926-05D7E11535BF\\DismHost.exe'
+2025-06-22 01:51:32,269 - ERROR - Failed to quarantine C:\Users\msi\AppData\Local\Temp\9592573F-0975-40AB-8A40-A40C81D2C5C6\DismCorePS.dll: [WinError 5] Access is denied: 'C:\\Users\\msi\\AppData\\Local\\Temp\\9592573F-0975-40AB-8A40-A40C81D2C5C6\\DismCorePS.dll'
+2025-06-22 01:51:32,277 - ERROR - Failed to quarantine C:\Users\msi\AppData\Local\Temp\974A3DF2-F6B6-4FCA-8A78-4DDCD2C56623\DismProv.dll: [WinError 5] Access is denied: 'C:\\Users\\msi\\AppData\\Local\\Temp\\974A3DF2-F6B6-4FCA-8A78-4DDCD2C56623\\DismProv.dll'
+2025-06-22 01:51:32,277 - ERROR - Failed to quarantine C:\Users\msi\AppData\Local\Temp\BBB1E18B-2FA8-47D8-A926-05D7E11535BF\CbsProvider.dll: [WinError 5] Access is denied: 'C:\\Users\\msi\\AppData\\Local\\Temp\\BBB1E18B-2FA8-47D8-A926-05D7E11535BF\\CbsProvider.dll'
+2025-06-22 01:51:32,292 - ERROR - Failed to quarantine C:\Users\msi\AppData\Local\Temp\BBB1E18B-2FA8-47D8-A926-05D7E11535BF\LogProvider.dll: [WinError 5] Access is denied: 'C:\\Users\\msi\\AppData\\Local\\Temp\\BBB1E18B-2FA8-47D8-A926-05D7E11535BF\\LogProvider.dll'
+2025-06-22 01:51:32,293 - ERROR - Failed to quarantine C:\Users\msi\AppData\Local\Temp\E14D146A-E2C8-4482-A0A4-F20FCA255017\CbsProvider.dll: [WinError 5] Access is denied: 'C:\\Users\\msi\\AppData\\Local\\Temp\\E14D146A-E2C8-4482-A0A4-F20FCA255017\\CbsProvider.dll'
+2025-06-22 01:51:32,293 - ERROR - Failed to quarantine C:\Users\msi\AppData\Local\Temp\BBB1E18B-2FA8-47D8-A926-05D7E11535BF\DismCorePS.dll: [WinError 5] Access is denied: 'C:\\Users\\msi\\AppData\\Local\\Temp\\BBB1E18B-2FA8-47D8-A926-05D7E11535BF\\DismCorePS.dll'
+2025-06-22 01:51:32,327 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:32] "POST /offline/quarantine/restore-all HTTP/1.1" 200 -
+2025-06-22 01:51:32,620 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:32] "GET /offline/quarantine/list HTTP/1.1" 200 -
+2025-06-22 01:51:32,658 - ERROR - Failed to quarantine C:\Users\msi\AppData\Local\Temp\E14D146A-E2C8-4482-A0A4-F20FCA255017\DismHost.exe: [WinError 5] Access is denied: 'C:\\Users\\msi\\AppData\\Local\\Temp\\E14D146A-E2C8-4482-A0A4-F20FCA255017\\DismHost.exe'
+2025-06-22 01:51:32,669 - INFO - Quarantined C:\Users\msi\AppData\Local\WinSparkle\EBWebView\Domain Actions\3.0.0.14\domain_actions.dll as 1e3ef7f0-7589-4e3c-abd7-773c05f415d0
+2025-06-22 01:51:33,236 - INFO - Quarantined C:\Users\msi\AppData\Local\WinSparkle\EBWebView\Speech Recognition\1.15.0.1\Microsoft.CognitiveServices.Speech.core.dll as af287d3e-ca68-4ff9-9b3d-1f212a3f72fa
+2025-06-22 01:51:33,854 - INFO - Quarantined C:\Users\msi\AppData\Roaming\discord\MediaFoundationWidevineCdm\x64\1.0.2738.0\Google.Widevine.CDM.dll as 4c6a5db4-94a6-46da-9459-abde09c253cb
+2025-06-22 01:51:33,894 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:33] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:51:35,774 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:35] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:51:35,849 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:35] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:35,907 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:35] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:51:36,040 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:36] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:51:36,257 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:36] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:51:36,398 - INFO - Quarantined C:\Users\msi\AppData\Roaming\GameRanger\GameRanger\Data\GameRanger.dll as f4511a9d-5c82-4a16-98c5-aeb432c60fd2
+2025-06-22 01:51:36,398 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:36] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:36,474 - INFO - Offline scan paused.
+2025-06-22 01:51:36,474 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:36] "POST /offline/toggle-pause HTTP/1.1" 200 -
+2025-06-22 01:51:36,513 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:36] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:36,573 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:36] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:36,583 - INFO - Quarantined C:\Users\msi\AppData\Roaming\GameRanger\GameRanger\Data\GameRangerLaunch.dll as 3ec449e4-084a-4c5b-8a8d-d26bab30db38
+2025-06-22 01:51:37,046 - INFO - Quarantined C:\Users\msi\AppData\Roaming\GameRanger\GameRanger Prefs\Components\c1\d3dcompiler_43.dll as 8c16ce03-c3c2-460f-84dc-2d35d29068e8
+2025-06-22 01:51:37,245 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:37] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:51:37,338 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:37] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:51:37,382 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:37] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:37,896 - INFO - Quarantined C:\Users\msi\AppData\Roaming\GameRanger\GameRanger Prefs\Components\c1\libGLESv2.dll as 0cb36780-2fa5-40bc-b459-309f2208d555
+2025-06-22 01:51:38,054 - ERROR - Failed to quarantine C:\Users\msi\AppData\Roaming\Microsoft\Installer\{57AC2A86-EC99-4E9C-9FF9-15DAA88D1FAE}\idle.exe: [WinError 5] Access is denied: 'C:\\Users\\msi\\AppData\\Roaming\\Microsoft\\Installer\\{57AC2A86-EC99-4E9C-9FF9-15DAA88D1FAE}\\idle.exe'
+2025-06-22 01:51:38,299 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:38] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:38,322 - INFO - Quarantined C:\Users\msi\AppData\Roaming\ow-electron\nmdmokcbonpeldmgijclhnlebnflfhcnbgpahibo\packages\hhideknibngookbhmhalphpipjeogcfefhobblkk\0.0.49\64\libowgameevents64.dll as 5557a407-3d8b-4972-8957-2b2a78f26cbc
+2025-06-22 01:51:38,502 - INFO - Quarantined C:\Users\msi\AppData\Roaming\GameRanger\GameRanger Prefs\Components\c3\libEGL.dll as 4490c592-e87d-4444-af4e-30281bdc15b7
+2025-06-22 01:51:38,752 - INFO - Quarantined C:\Users\msi\AppData\Roaming\Python\Python311\Scripts\ipython.exe as 377c9cd7-acae-46df-9996-1e1852a5c326
+2025-06-22 01:51:38,794 - INFO - Quarantined C:\Users\msi\AppData\Roaming\ow-electron\nmdmokcbonpeldmgijclhnlebnflfhcnbgpahibo\packages\hhideknibngookbhmhalphpipjeogcfefhobblkk\0.0.49\64\gep_tftext.dll as 070e0ff8-0e6c-481c-ac34-1cd2f6e2c5fe
+2025-06-22 01:51:39,035 - INFO - Quarantined C:\Users\msi\AppData\Roaming\ow-electron\nmdmokcbonpeldmgijclhnlebnflfhcnbgpahibo\packages\hhideknibngookbhmhalphpipjeogcfefhobblkk\0.0.49\GEPPlugin64.dll as 028d66af-7c0d-4778-a69d-cb98894f45c6
+2025-06-22 01:51:39,302 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:39] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:51:39,334 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:39] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:51:39,343 - INFO - Quarantined C:\Users\msi\AppData\Roaming\Python\Python311\Scripts\ipython3.exe as b2ab0b01-cbba-4fbb-9287-c1b4f165be0f
+2025-06-22 01:51:39,378 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:39] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:39,379 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:39] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:51:39,526 - ERROR - Failed to auto-restore b7376f6c-914b-4985-8112-78c1649d9bb6: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\b7376f6c-914b-4985-8112-78c1649d9bb6.quarantined'
+2025-06-22 01:51:39,618 - INFO - Quarantined C:\Users\msi\AppData\Roaming\GameRanger\GameRanger Prefs\Components\c3\d3dcompiler_47.dll as 0ddfa62b-d904-4fd4-98d5-97b7022b398d
+2025-06-22 01:51:39,710 - ERROR - Failed to auto-restore 52688fc5-1f72-4267-9569-9d6ff7b4170d: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\52688fc5-1f72-4267-9569-9d6ff7b4170d.quarantined'
+2025-06-22 01:51:40,026 - ERROR - Failed to auto-restore 99b8a949-9b65-4747-9223-1b25d8e9bee7: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\99b8a949-9b65-4747-9223-1b25d8e9bee7.quarantined'
+2025-06-22 01:51:40,118 - ERROR - Failed to auto-restore c2383baa-6de9-44d2-9a13-1bde564274ca: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\c2383baa-6de9-44d2-9a13-1bde564274ca.quarantined'
+2025-06-22 01:51:40,194 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:40] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:40,220 - ERROR - Failed to auto-restore 3dcc4491-b091-4182-b1f1-853066c73290: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\3dcc4491-b091-4182-b1f1-853066c73290.quarantined'
+2025-06-22 01:51:40,350 - ERROR - Failed to auto-restore 984ca03a-ff70-4715-8212-3ee81eed548b: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\984ca03a-ff70-4715-8212-3ee81eed548b.quarantined'
+2025-06-22 01:51:40,446 - ERROR - Failed to auto-restore a9d3deb1-bcae-4a0c-997a-b32d014bd282: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\a9d3deb1-bcae-4a0c-997a-b32d014bd282.quarantined'
+2025-06-22 01:51:40,916 - ERROR - Failed to auto-restore f414d5dc-ab7e-47ab-aa34-17855be67849: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\f414d5dc-ab7e-47ab-aa34-17855be67849.quarantined'
+2025-06-22 01:51:40,948 - ERROR - Failed to auto-restore 8986c733-4b2b-4b24-95f0-87aa558d3023: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\8986c733-4b2b-4b24-95f0-87aa558d3023.quarantined'
+2025-06-22 01:51:40,948 - ERROR - Failed to auto-restore f461fa4b-bc61-4675-8306-3a34795910c4: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\f461fa4b-bc61-4675-8306-3a34795910c4.quarantined'
+2025-06-22 01:51:40,948 - ERROR - Failed to auto-restore 95951187-b64a-4cc6-b862-383bade3fe27: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\95951187-b64a-4cc6-b862-383bade3fe27.quarantined'
+2025-06-22 01:51:40,948 - ERROR - Failed to auto-restore 56e7abf3-f6e6-45c2-ab85-70e5f5b453ba: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\56e7abf3-f6e6-45c2-ab85-70e5f5b453ba.quarantined'
+2025-06-22 01:51:40,964 - ERROR - Failed to auto-restore 8b38add3-c9f6-48ad-8e02-b8f5a4107d2d: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\8b38add3-c9f6-48ad-8e02-b8f5a4107d2d.quarantined'
+2025-06-22 01:51:40,964 - ERROR - Failed to auto-restore 21790cb9-5c4f-4a1b-8c91-1b74b41add27: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\21790cb9-5c4f-4a1b-8c91-1b74b41add27.quarantined'
+2025-06-22 01:51:40,964 - ERROR - Failed to auto-restore c4644baf-2f88-44a1-a26a-021e39ac8892: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\c4644baf-2f88-44a1-a26a-021e39ac8892.quarantined'
+2025-06-22 01:51:40,964 - ERROR - Failed to auto-restore bc91c1cd-cfe9-41ac-a0b3-fc6277d7d9e6: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\bc91c1cd-cfe9-41ac-a0b3-fc6277d7d9e6.quarantined'
+2025-06-22 01:51:40,964 - ERROR - Failed to auto-restore c9c5178e-21fc-4afd-b1c3-1a72e3bc44a6: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\c9c5178e-21fc-4afd-b1c3-1a72e3bc44a6.quarantined'
+2025-06-22 01:51:40,964 - ERROR - Failed to auto-restore 9c4e9dad-8124-456f-8560-16af04247152: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\9c4e9dad-8124-456f-8560-16af04247152.quarantined'
+2025-06-22 01:51:40,964 - ERROR - Failed to auto-restore 4ed83ee6-0c9d-4c6e-a1f0-9b42fa6711b7: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\4ed83ee6-0c9d-4c6e-a1f0-9b42fa6711b7.quarantined'
+2025-06-22 01:51:40,979 - INFO - Quarantined C:\Users\msi\AppData\Roaming\GameRanger\GameRanger Prefs\Components\c1\libcef_ns1.dll as a5533a00-b462-41b8-b17b-caf594b4e259
+2025-06-22 01:51:40,989 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:40] "POST /offline/quarantine/restore-all HTTP/1.1" 200 -
+2025-06-22 01:51:41,009 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:41] "GET /offline/quarantine/list HTTP/1.1" 200 -
+2025-06-22 01:51:48,755 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:48] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:51:48,756 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:48] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:51:48,761 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:48] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:48,763 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:48] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:51:49,153 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:49] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:51:49,153 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:49] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:51:49,156 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:49] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:51:49,172 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:49] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:49,962 - ERROR - Failed to auto-restore b7376f6c-914b-4985-8112-78c1649d9bb6: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\b7376f6c-914b-4985-8112-78c1649d9bb6.quarantined'
+2025-06-22 01:51:49,963 - ERROR - Failed to auto-restore 52688fc5-1f72-4267-9569-9d6ff7b4170d: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\52688fc5-1f72-4267-9569-9d6ff7b4170d.quarantined'
+2025-06-22 01:51:49,964 - ERROR - Failed to auto-restore 99b8a949-9b65-4747-9223-1b25d8e9bee7: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\99b8a949-9b65-4747-9223-1b25d8e9bee7.quarantined'
+2025-06-22 01:51:49,964 - ERROR - Failed to auto-restore c2383baa-6de9-44d2-9a13-1bde564274ca: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\c2383baa-6de9-44d2-9a13-1bde564274ca.quarantined'
+2025-06-22 01:51:49,964 - ERROR - Failed to auto-restore 3dcc4491-b091-4182-b1f1-853066c73290: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\3dcc4491-b091-4182-b1f1-853066c73290.quarantined'
+2025-06-22 01:51:49,964 - ERROR - Failed to auto-restore 984ca03a-ff70-4715-8212-3ee81eed548b: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\984ca03a-ff70-4715-8212-3ee81eed548b.quarantined'
+2025-06-22 01:51:49,966 - ERROR - Failed to auto-restore a9d3deb1-bcae-4a0c-997a-b32d014bd282: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\a9d3deb1-bcae-4a0c-997a-b32d014bd282.quarantined'
+2025-06-22 01:51:49,967 - ERROR - Failed to auto-restore f414d5dc-ab7e-47ab-aa34-17855be67849: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\f414d5dc-ab7e-47ab-aa34-17855be67849.quarantined'
+2025-06-22 01:51:49,967 - ERROR - Failed to auto-restore 8986c733-4b2b-4b24-95f0-87aa558d3023: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\8986c733-4b2b-4b24-95f0-87aa558d3023.quarantined'
+2025-06-22 01:51:49,968 - ERROR - Failed to auto-restore f461fa4b-bc61-4675-8306-3a34795910c4: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\f461fa4b-bc61-4675-8306-3a34795910c4.quarantined'
+2025-06-22 01:51:49,969 - ERROR - Failed to auto-restore 95951187-b64a-4cc6-b862-383bade3fe27: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\95951187-b64a-4cc6-b862-383bade3fe27.quarantined'
+2025-06-22 01:51:49,970 - ERROR - Failed to auto-restore 56e7abf3-f6e6-45c2-ab85-70e5f5b453ba: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\56e7abf3-f6e6-45c2-ab85-70e5f5b453ba.quarantined'
+2025-06-22 01:51:49,970 - ERROR - Failed to auto-restore 8b38add3-c9f6-48ad-8e02-b8f5a4107d2d: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\8b38add3-c9f6-48ad-8e02-b8f5a4107d2d.quarantined'
+2025-06-22 01:51:49,971 - ERROR - Failed to auto-restore 21790cb9-5c4f-4a1b-8c91-1b74b41add27: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\21790cb9-5c4f-4a1b-8c91-1b74b41add27.quarantined'
+2025-06-22 01:51:49,972 - ERROR - Failed to auto-restore c4644baf-2f88-44a1-a26a-021e39ac8892: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\c4644baf-2f88-44a1-a26a-021e39ac8892.quarantined'
+2025-06-22 01:51:49,972 - ERROR - Failed to auto-restore bc91c1cd-cfe9-41ac-a0b3-fc6277d7d9e6: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\bc91c1cd-cfe9-41ac-a0b3-fc6277d7d9e6.quarantined'
+2025-06-22 01:51:49,973 - ERROR - Failed to auto-restore c9c5178e-21fc-4afd-b1c3-1a72e3bc44a6: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\c9c5178e-21fc-4afd-b1c3-1a72e3bc44a6.quarantined'
+2025-06-22 01:51:49,973 - ERROR - Failed to auto-restore 9c4e9dad-8124-456f-8560-16af04247152: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\9c4e9dad-8124-456f-8560-16af04247152.quarantined'
+2025-06-22 01:51:49,974 - ERROR - Failed to auto-restore 4ed83ee6-0c9d-4c6e-a1f0-9b42fa6711b7: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\4ed83ee6-0c9d-4c6e-a1f0-9b42fa6711b7.quarantined'
+2025-06-22 01:51:49,975 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:49] "POST /offline/quarantine/restore-all HTTP/1.1" 200 -
+2025-06-22 01:51:49,987 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:49] "GET /offline/quarantine/list HTTP/1.1" 200 -
+2025-06-22 01:51:51,008 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:51] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:51,152 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:51] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:51:51,156 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:51] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:51:51,175 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:51] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:52,120 - ERROR - Failed to auto-restore b7376f6c-914b-4985-8112-78c1649d9bb6: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\b7376f6c-914b-4985-8112-78c1649d9bb6.quarantined'
+2025-06-22 01:51:52,123 - ERROR - Failed to auto-restore 52688fc5-1f72-4267-9569-9d6ff7b4170d: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\52688fc5-1f72-4267-9569-9d6ff7b4170d.quarantined'
+2025-06-22 01:51:52,124 - ERROR - Failed to auto-restore 99b8a949-9b65-4747-9223-1b25d8e9bee7: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\99b8a949-9b65-4747-9223-1b25d8e9bee7.quarantined'
+2025-06-22 01:51:52,125 - ERROR - Failed to auto-restore c2383baa-6de9-44d2-9a13-1bde564274ca: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\c2383baa-6de9-44d2-9a13-1bde564274ca.quarantined'
+2025-06-22 01:51:52,126 - ERROR - Failed to auto-restore 3dcc4491-b091-4182-b1f1-853066c73290: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\3dcc4491-b091-4182-b1f1-853066c73290.quarantined'
+2025-06-22 01:51:52,126 - ERROR - Failed to auto-restore 984ca03a-ff70-4715-8212-3ee81eed548b: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\984ca03a-ff70-4715-8212-3ee81eed548b.quarantined'
+2025-06-22 01:51:52,127 - ERROR - Failed to auto-restore a9d3deb1-bcae-4a0c-997a-b32d014bd282: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\a9d3deb1-bcae-4a0c-997a-b32d014bd282.quarantined'
+2025-06-22 01:51:52,127 - ERROR - Failed to auto-restore f414d5dc-ab7e-47ab-aa34-17855be67849: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\f414d5dc-ab7e-47ab-aa34-17855be67849.quarantined'
+2025-06-22 01:51:52,128 - ERROR - Failed to auto-restore 8986c733-4b2b-4b24-95f0-87aa558d3023: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\8986c733-4b2b-4b24-95f0-87aa558d3023.quarantined'
+2025-06-22 01:51:52,128 - ERROR - Failed to auto-restore f461fa4b-bc61-4675-8306-3a34795910c4: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\f461fa4b-bc61-4675-8306-3a34795910c4.quarantined'
+2025-06-22 01:51:52,129 - ERROR - Failed to auto-restore 95951187-b64a-4cc6-b862-383bade3fe27: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\95951187-b64a-4cc6-b862-383bade3fe27.quarantined'
+2025-06-22 01:51:52,129 - ERROR - Failed to auto-restore 56e7abf3-f6e6-45c2-ab85-70e5f5b453ba: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\56e7abf3-f6e6-45c2-ab85-70e5f5b453ba.quarantined'
+2025-06-22 01:51:52,130 - ERROR - Failed to auto-restore 8b38add3-c9f6-48ad-8e02-b8f5a4107d2d: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\8b38add3-c9f6-48ad-8e02-b8f5a4107d2d.quarantined'
+2025-06-22 01:51:52,130 - ERROR - Failed to auto-restore 21790cb9-5c4f-4a1b-8c91-1b74b41add27: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\21790cb9-5c4f-4a1b-8c91-1b74b41add27.quarantined'
+2025-06-22 01:51:52,131 - ERROR - Failed to auto-restore c4644baf-2f88-44a1-a26a-021e39ac8892: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\c4644baf-2f88-44a1-a26a-021e39ac8892.quarantined'
+2025-06-22 01:51:52,131 - ERROR - Failed to auto-restore bc91c1cd-cfe9-41ac-a0b3-fc6277d7d9e6: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\bc91c1cd-cfe9-41ac-a0b3-fc6277d7d9e6.quarantined'
+2025-06-22 01:51:52,132 - ERROR - Failed to auto-restore c9c5178e-21fc-4afd-b1c3-1a72e3bc44a6: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\c9c5178e-21fc-4afd-b1c3-1a72e3bc44a6.quarantined'
+2025-06-22 01:51:52,132 - ERROR - Failed to auto-restore 9c4e9dad-8124-456f-8560-16af04247152: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\9c4e9dad-8124-456f-8560-16af04247152.quarantined'
+2025-06-22 01:51:52,133 - ERROR - Failed to auto-restore 4ed83ee6-0c9d-4c6e-a1f0-9b42fa6711b7: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\4ed83ee6-0c9d-4c6e-a1f0-9b42fa6711b7.quarantined'
+2025-06-22 01:51:52,135 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:52] "POST /offline/quarantine/restore-all HTTP/1.1" 200 -
+2025-06-22 01:51:52,148 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:52] "GET /offline/quarantine/list HTTP/1.1" 200 -
+2025-06-22 01:51:53,081 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:53] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:53,152 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:53] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:51:53,155 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:53] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:51:53,173 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:53] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:54,157 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:54] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:51:54,177 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:54] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:55,154 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:55] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:51:55,154 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:55] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:51:55,172 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:55] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:56,171 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:56] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:57,153 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:57] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:51:57,156 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:57] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:51:57,170 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:57] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:58,169 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:58] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:51:59,497 - ERROR - Failed to restore bc91c1cd-cfe9-41ac-a0b3-fc6277d7d9e6: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\bc91c1cd-cfe9-41ac-a0b3-fc6277d7d9e6.quarantined'
+2025-06-22 01:51:59,499 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:59] "[35m[1mPOST /offline/quarantine/restore/bc91c1cd-cfe9-41ac-a0b3-fc6277d7d9e6 HTTP/1.1[0m" 500 -
+2025-06-22 01:51:59,503 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:59] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:51:59,503 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:59] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:51:59,503 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:59] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:51:59,511 - INFO - 127.0.0.1 - - [22/Jun/2025 01:51:59] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:04,971 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:04] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:04,975 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:04] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:52:04,977 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:04] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:52:04,978 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:04] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:52:05,152 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:05] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:52:05,155 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:05] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:52:05,171 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:05] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:06,174 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:06] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:06,752 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:06] "GET /socket.io/?EIO=4&transport=websocket&sid=AhGSrgdJ2QU-kHCYAAAD HTTP/1.1" 200 -
+2025-06-22 01:52:06,756 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:06] "GET / HTTP/1.1" 200 -
+2025-06-22 01:52:06,782 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:06] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-06-22 01:52:06,784 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:06] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-06-22 01:52:06,855 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:06] "GET /socket.io/?EIO=4&transport=polling&t=PUKiIL2 HTTP/1.1" 200 -
+2025-06-22 01:52:06,858 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:06] "GET /offline/quarantine/list HTTP/1.1" 200 -
+2025-06-22 01:52:06,858 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:06] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:52:06,870 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:06] "POST /socket.io/?EIO=4&transport=polling&t=PUKiILH&sid=RQNRfPaFzD63h10gAAAF HTTP/1.1" 200 -
+2025-06-22 01:52:06,872 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:06] "GET /socket.io/?EIO=4&transport=polling&t=PUKiILI&sid=RQNRfPaFzD63h10gAAAF HTTP/1.1" 200 -
+2025-06-22 01:52:06,888 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:06] "[36mGET /static/favicon.png HTTP/1.1[0m" 304 -
+2025-06-22 01:52:07,886 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:07] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:09,202 - ERROR - Failed to auto-restore b7376f6c-914b-4985-8112-78c1649d9bb6: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\b7376f6c-914b-4985-8112-78c1649d9bb6.quarantined'
+2025-06-22 01:52:09,203 - ERROR - Failed to auto-restore 52688fc5-1f72-4267-9569-9d6ff7b4170d: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\52688fc5-1f72-4267-9569-9d6ff7b4170d.quarantined'
+2025-06-22 01:52:09,203 - ERROR - Failed to auto-restore 99b8a949-9b65-4747-9223-1b25d8e9bee7: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\99b8a949-9b65-4747-9223-1b25d8e9bee7.quarantined'
+2025-06-22 01:52:09,203 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:09] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:52:09,208 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:09] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:52:09,209 - ERROR - Failed to auto-restore c2383baa-6de9-44d2-9a13-1bde564274ca: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\c2383baa-6de9-44d2-9a13-1bde564274ca.quarantined'
+2025-06-22 01:52:09,216 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:09] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:09,217 - ERROR - Failed to auto-restore 3dcc4491-b091-4182-b1f1-853066c73290: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\3dcc4491-b091-4182-b1f1-853066c73290.quarantined'
+2025-06-22 01:52:09,218 - ERROR - Failed to auto-restore 984ca03a-ff70-4715-8212-3ee81eed548b: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\984ca03a-ff70-4715-8212-3ee81eed548b.quarantined'
+2025-06-22 01:52:09,219 - ERROR - Failed to auto-restore a9d3deb1-bcae-4a0c-997a-b32d014bd282: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\a9d3deb1-bcae-4a0c-997a-b32d014bd282.quarantined'
+2025-06-22 01:52:09,220 - ERROR - Failed to auto-restore f414d5dc-ab7e-47ab-aa34-17855be67849: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\f414d5dc-ab7e-47ab-aa34-17855be67849.quarantined'
+2025-06-22 01:52:09,220 - ERROR - Failed to auto-restore 8986c733-4b2b-4b24-95f0-87aa558d3023: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\8986c733-4b2b-4b24-95f0-87aa558d3023.quarantined'
+2025-06-22 01:52:09,221 - ERROR - Failed to auto-restore f461fa4b-bc61-4675-8306-3a34795910c4: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\f461fa4b-bc61-4675-8306-3a34795910c4.quarantined'
+2025-06-22 01:52:09,221 - ERROR - Failed to auto-restore 95951187-b64a-4cc6-b862-383bade3fe27: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\95951187-b64a-4cc6-b862-383bade3fe27.quarantined'
+2025-06-22 01:52:09,222 - ERROR - Failed to auto-restore 56e7abf3-f6e6-45c2-ab85-70e5f5b453ba: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\56e7abf3-f6e6-45c2-ab85-70e5f5b453ba.quarantined'
+2025-06-22 01:52:09,222 - ERROR - Failed to auto-restore 8b38add3-c9f6-48ad-8e02-b8f5a4107d2d: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\8b38add3-c9f6-48ad-8e02-b8f5a4107d2d.quarantined'
+2025-06-22 01:52:09,223 - ERROR - Failed to auto-restore 21790cb9-5c4f-4a1b-8c91-1b74b41add27: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\21790cb9-5c4f-4a1b-8c91-1b74b41add27.quarantined'
+2025-06-22 01:52:09,223 - ERROR - Failed to auto-restore c4644baf-2f88-44a1-a26a-021e39ac8892: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\c4644baf-2f88-44a1-a26a-021e39ac8892.quarantined'
+2025-06-22 01:52:09,223 - ERROR - Failed to auto-restore bc91c1cd-cfe9-41ac-a0b3-fc6277d7d9e6: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\bc91c1cd-cfe9-41ac-a0b3-fc6277d7d9e6.quarantined'
+2025-06-22 01:52:09,223 - ERROR - Failed to auto-restore c9c5178e-21fc-4afd-b1c3-1a72e3bc44a6: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\c9c5178e-21fc-4afd-b1c3-1a72e3bc44a6.quarantined'
+2025-06-22 01:52:09,223 - ERROR - Failed to auto-restore 9c4e9dad-8124-456f-8560-16af04247152: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\9c4e9dad-8124-456f-8560-16af04247152.quarantined'
+2025-06-22 01:52:09,223 - ERROR - Failed to auto-restore 4ed83ee6-0c9d-4c6e-a1f0-9b42fa6711b7: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\4ed83ee6-0c9d-4c6e-a1f0-9b42fa6711b7.quarantined'
+2025-06-22 01:52:09,223 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:09] "POST /offline/quarantine/restore-all HTTP/1.1" 200 -
+2025-06-22 01:52:09,242 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:09] "GET /offline/quarantine/list HTTP/1.1" 200 -
+2025-06-22 01:52:10,250 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:10] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:10,856 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:10] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:52:10,863 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:10] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:52:10,887 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:10] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:11,857 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:11] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:52:11,886 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:11] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:12,857 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:12] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:52:12,860 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:12] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:52:12,885 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:12] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:13,886 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:13] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:14,857 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:14] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:52:14,857 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:14] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:52:14,886 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:14] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:15,886 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:15] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:16,854 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:16] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:52:16,854 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:16] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:52:16,854 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:16] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:52:16,886 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:16] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:17,884 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:17] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:18,856 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:18] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:52:18,856 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:18] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:52:18,883 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:18] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:19,882 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:19] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:21,610 - ERROR - Failed to auto-restore b7376f6c-914b-4985-8112-78c1649d9bb6: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\b7376f6c-914b-4985-8112-78c1649d9bb6.quarantined'
+2025-06-22 01:52:21,613 - ERROR - Failed to auto-restore 52688fc5-1f72-4267-9569-9d6ff7b4170d: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\52688fc5-1f72-4267-9569-9d6ff7b4170d.quarantined'
+2025-06-22 01:52:21,614 - ERROR - Failed to auto-restore 99b8a949-9b65-4747-9223-1b25d8e9bee7: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\99b8a949-9b65-4747-9223-1b25d8e9bee7.quarantined'
+2025-06-22 01:52:21,614 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:21] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:52:21,616 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:21] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:52:21,622 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:21] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:21,623 - ERROR - Failed to auto-restore c2383baa-6de9-44d2-9a13-1bde564274ca: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\c2383baa-6de9-44d2-9a13-1bde564274ca.quarantined'
+2025-06-22 01:52:21,624 - ERROR - Failed to auto-restore 3dcc4491-b091-4182-b1f1-853066c73290: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\3dcc4491-b091-4182-b1f1-853066c73290.quarantined'
+2025-06-22 01:52:21,625 - ERROR - Failed to auto-restore 984ca03a-ff70-4715-8212-3ee81eed548b: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\984ca03a-ff70-4715-8212-3ee81eed548b.quarantined'
+2025-06-22 01:52:21,626 - ERROR - Failed to auto-restore a9d3deb1-bcae-4a0c-997a-b32d014bd282: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\a9d3deb1-bcae-4a0c-997a-b32d014bd282.quarantined'
+2025-06-22 01:52:21,626 - ERROR - Failed to auto-restore f414d5dc-ab7e-47ab-aa34-17855be67849: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\f414d5dc-ab7e-47ab-aa34-17855be67849.quarantined'
+2025-06-22 01:52:21,627 - ERROR - Failed to auto-restore 8986c733-4b2b-4b24-95f0-87aa558d3023: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\8986c733-4b2b-4b24-95f0-87aa558d3023.quarantined'
+2025-06-22 01:52:21,627 - ERROR - Failed to auto-restore f461fa4b-bc61-4675-8306-3a34795910c4: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\f461fa4b-bc61-4675-8306-3a34795910c4.quarantined'
+2025-06-22 01:52:21,628 - ERROR - Failed to auto-restore 95951187-b64a-4cc6-b862-383bade3fe27: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\95951187-b64a-4cc6-b862-383bade3fe27.quarantined'
+2025-06-22 01:52:21,628 - ERROR - Failed to auto-restore 56e7abf3-f6e6-45c2-ab85-70e5f5b453ba: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\56e7abf3-f6e6-45c2-ab85-70e5f5b453ba.quarantined'
+2025-06-22 01:52:21,628 - ERROR - Failed to auto-restore 8b38add3-c9f6-48ad-8e02-b8f5a4107d2d: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\8b38add3-c9f6-48ad-8e02-b8f5a4107d2d.quarantined'
+2025-06-22 01:52:21,628 - ERROR - Failed to auto-restore 21790cb9-5c4f-4a1b-8c91-1b74b41add27: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\21790cb9-5c4f-4a1b-8c91-1b74b41add27.quarantined'
+2025-06-22 01:52:21,628 - ERROR - Failed to auto-restore c4644baf-2f88-44a1-a26a-021e39ac8892: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\c4644baf-2f88-44a1-a26a-021e39ac8892.quarantined'
+2025-06-22 01:52:21,628 - ERROR - Failed to auto-restore bc91c1cd-cfe9-41ac-a0b3-fc6277d7d9e6: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\bc91c1cd-cfe9-41ac-a0b3-fc6277d7d9e6.quarantined'
+2025-06-22 01:52:21,628 - ERROR - Failed to auto-restore c9c5178e-21fc-4afd-b1c3-1a72e3bc44a6: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\c9c5178e-21fc-4afd-b1c3-1a72e3bc44a6.quarantined'
+2025-06-22 01:52:21,628 - ERROR - Failed to auto-restore 9c4e9dad-8124-456f-8560-16af04247152: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\9c4e9dad-8124-456f-8560-16af04247152.quarantined'
+2025-06-22 01:52:21,628 - ERROR - Failed to auto-restore 4ed83ee6-0c9d-4c6e-a1f0-9b42fa6711b7: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\4ed83ee6-0c9d-4c6e-a1f0-9b42fa6711b7.quarantined'
+2025-06-22 01:52:21,628 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:21] "POST /offline/quarantine/restore-all HTTP/1.1" 200 -
+2025-06-22 01:52:21,650 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:21] "GET /offline/quarantine/list HTTP/1.1" 200 -
+2025-06-22 01:52:22,637 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:22] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:52:22,641 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:22] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:22,852 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:22] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:52:22,861 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:22] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:52:22,885 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:22] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:23,056 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:23] "GET /socket.io/?EIO=4&transport=websocket&sid=RQNRfPaFzD63h10gAAAF HTTP/1.1" 200 -
+2025-06-22 01:52:23,062 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:23] "GET / HTTP/1.1" 200 -
+2025-06-22 01:52:23,082 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:23] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-06-22 01:52:23,083 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:23] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-06-22 01:52:23,116 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:23] "GET /socket.io/?EIO=4&transport=polling&t=PUKiMJ9 HTTP/1.1" 200 -
+2025-06-22 01:52:23,118 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:23] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:52:23,120 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:23] "GET /offline/quarantine/list HTTP/1.1" 200 -
+2025-06-22 01:52:23,127 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:23] "POST /socket.io/?EIO=4&transport=polling&t=PUKiMJJ&sid=lMIwuOF8As3pC35OAAAH HTTP/1.1" 200 -
+2025-06-22 01:52:23,130 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:23] "GET /socket.io/?EIO=4&transport=polling&t=PUKiMJK&sid=lMIwuOF8As3pC35OAAAH HTTP/1.1" 200 -
+2025-06-22 01:52:23,139 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:23] "[36mGET /static/favicon.png HTTP/1.1[0m" 304 -
+2025-06-22 01:52:23,145 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:23] "GET /socket.io/?EIO=4&transport=polling&t=PUKiMJe&sid=lMIwuOF8As3pC35OAAAH HTTP/1.1" 200 -
+2025-06-22 01:52:24,141 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:24] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:25,116 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:25] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:52:25,116 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:25] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:52:25,139 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:25] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:25,992 - ERROR - Failed to restore b7376f6c-914b-4985-8112-78c1649d9bb6: [Errno 2] No such file or directory: 'C:\\Users\\msi\\Desktop\\RDPS\\quarantine\\b7376f6c-914b-4985-8112-78c1649d9bb6.quarantined'
+2025-06-22 01:52:25,992 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:25] "[35m[1mPOST /offline/quarantine/restore/b7376f6c-914b-4985-8112-78c1649d9bb6 HTTP/1.1[0m" 500 -
+2025-06-22 01:52:27,185 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:27] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:27,186 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:27] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:52:27,187 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:27] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:52:28,116 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:28] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:52:28,137 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:28] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:29,284 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:29] "POST /offline/quarantine/delete-all HTTP/1.1" 200 -
+2025-06-22 01:52:29,284 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:29] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:52:29,289 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:29] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:52:29,294 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:29] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:29,298 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:29] "GET /offline/quarantine/list HTTP/1.1" 200 -
+2025-06-22 01:52:30,230 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:30] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:31,122 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:31] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:52:31,123 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:31] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:52:31,137 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:31] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:32,141 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:32] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:33,116 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:33] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:52:33,118 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:33] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:52:33,121 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:33] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:52:33,140 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:33] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:34,135 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:34] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:34,928 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:34] "GET /socket.io/?EIO=4&transport=websocket&sid=lMIwuOF8As3pC35OAAAH HTTP/1.1" 200 -
+2025-06-22 01:52:34,934 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:34] "GET / HTTP/1.1" 200 -
+2025-06-22 01:52:34,953 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:34] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-06-22 01:52:34,954 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:34] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-06-22 01:52:34,985 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:34] "GET /socket.io/?EIO=4&transport=polling&t=PUKiPCb HTTP/1.1" 200 -
+2025-06-22 01:52:34,986 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:34] "GET /offline/quarantine/list HTTP/1.1" 200 -
+2025-06-22 01:52:34,988 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:34] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:52:34,993 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:34] "POST /socket.io/?EIO=4&transport=polling&t=PUKiPCl&sid=gxpl3jrn36SqucGPAAAJ HTTP/1.1" 200 -
+2025-06-22 01:52:34,993 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:34] "GET /socket.io/?EIO=4&transport=polling&t=PUKiPCl.0&sid=gxpl3jrn36SqucGPAAAJ HTTP/1.1" 200 -
+2025-06-22 01:52:35,006 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:35] "[36mGET /static/favicon.png HTTP/1.1[0m" 304 -
+2025-06-22 01:52:35,999 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:35] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:36,982 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:36] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:52:36,993 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:36] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:52:37,005 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:37] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:37,998 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:37] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:38,504 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:38] "GET /socket.io/?EIO=4&transport=websocket&sid=gxpl3jrn36SqucGPAAAJ HTTP/1.1" 200 -
+2025-06-22 01:52:38,504 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:38] "GET / HTTP/1.1" 200 -
+2025-06-22 01:52:38,531 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:38] "GET /static/styles.css HTTP/1.1" 200 -
+2025-06-22 01:52:38,531 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:38] "GET /static/script.js HTTP/1.1" 200 -
+2025-06-22 01:52:39,034 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:39] "GET /socket.io/?EIO=4&transport=polling&t=PUKiQBt HTTP/1.1" 200 -
+2025-06-22 01:52:39,035 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:39] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:52:39,038 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:39] "GET /offline/quarantine/list HTTP/1.1" 200 -
+2025-06-22 01:52:39,048 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:39] "POST /socket.io/?EIO=4&transport=polling&t=PUKiQC4&sid=t9LDgKxa2v_kGE-EAAAL HTTP/1.1" 200 -
+2025-06-22 01:52:39,050 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:39] "GET /socket.io/?EIO=4&transport=polling&t=PUKiQC4.0&sid=t9LDgKxa2v_kGE-EAAAL HTTP/1.1" 200 -
+2025-06-22 01:52:39,223 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:39] "GET /static/favicon.png HTTP/1.1" 200 -
+2025-06-22 01:52:40,045 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:40] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:41,037 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:41] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:52:41,037 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:41] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:52:41,052 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:41] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:42,044 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:42] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:43,033 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:43] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:52:43,037 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:43] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:52:43,050 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:43] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:44,034 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:44] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:52:44,042 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:44] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:45,038 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:45] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:52:45,039 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:45] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:52:45,052 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:45] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:46,055 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:46] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:47,031 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:47] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:52:47,038 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:47] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:52:47,048 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:47] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:48,047 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:48] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:49,038 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:49] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:52:49,038 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:49] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:52:49,038 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:49] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:52:49,056 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:49] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:49,146 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:49] "POST /offline/scan-directory HTTP/1.1" 200 -
+2025-06-22 01:52:50,152 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:50] "GET /offline/status/b84a9bd5-a8d4-449c-90db-d96d60d87485 HTTP/1.1" 200 -
+2025-06-22 01:52:51,034 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:51] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:52:51,038 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:51] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:52:51,152 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:51] "GET /offline/status/b84a9bd5-a8d4-449c-90db-d96d60d87485 HTTP/1.1" 200 -
+2025-06-22 01:52:52,152 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:52] "GET /offline/status/b84a9bd5-a8d4-449c-90db-d96d60d87485 HTTP/1.1" 200 -
+2025-06-22 01:52:53,034 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:53] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:52:53,038 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:53] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:52:53,152 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:53] "GET /offline/status/b84a9bd5-a8d4-449c-90db-d96d60d87485 HTTP/1.1" 200 -
+2025-06-22 01:52:54,032 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:54] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:52:55,033 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:55] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:52:55,040 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:55] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:52:55,048 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:55] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:56,044 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:56] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:57,035 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:57] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:52:57,035 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:57] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:52:57,047 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:57] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:58,051 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:58] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:52:59,038 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:59] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:52:59,039 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:59] "GET /offline/schedule/status HTTP/1.1" 200 -
+2025-06-22 01:52:59,041 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:59] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:52:59,044 - INFO - 127.0.0.1 - - [22/Jun/2025 01:52:59] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:53:00,044 - INFO - 127.0.0.1 - - [22/Jun/2025 01:53:00] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:53:01,034 - INFO - 127.0.0.1 - - [22/Jun/2025 01:53:01] "GET /system-stats HTTP/1.1" 200 -
+2025-06-22 01:53:01,038 - INFO - 127.0.0.1 - - [22/Jun/2025 01:53:01] "GET /online/status HTTP/1.1" 200 -
+2025-06-22 01:53:01,043 - INFO - 127.0.0.1 - - [22/Jun/2025 01:53:01] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:53:02,047 - INFO - 127.0.0.1 - - [22/Jun/2025 01:53:02] "GET /offline/status/25d94a01-fd85-4a2b-8a50-08b7f823ba0a HTTP/1.1" 200 -
+2025-06-22 01:53:02,928 - INFO - 127.0.0.1 - - [22/Jun/2025 01:53:02] "GET /socket.io/?EIO=4&transport=websocket&sid=t9LDgKxa2v_kGE-EAAAL HTTP/1.1" 200 -
